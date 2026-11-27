@@ -2,6 +2,7 @@ Which class should I pick based on my Stats? This page is organized by type of c
 
 If a second high stat is needed, it is included with (+STAT)
 
+Refer to [[Character Creation]] for the sourcebooks of each class.
 
 
 ## Usual classes
@@ -31,7 +32,7 @@ Kineticist, Wood Elf.
 Goblin.
 
 ### DEX & CHA
-Tiefling, Arcane Bard, Changeling.
+Tiefling, Arcane Bard, Changeling, Dhampir.
 
 ### STR & CON
 Gargantua, Dwarf Brewmaster.

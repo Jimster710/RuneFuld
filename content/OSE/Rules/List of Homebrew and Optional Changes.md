@@ -23,8 +23,9 @@ All Martial classes (Fighter, Dwarf, etc.) get a save vs. death upon being reduc
 ## General Changes
 1. During character creation, you can swap two stats, up to two times. For example, you roll an 8 for STR, a 15 for INT, a 10 for WIS, a 14 for  DEX, an 8 CON, and a 12 for CHA. That is an array of 8 15 10 14 8 12. You can swap the INT/STR and the CHA/CON to get a final array of 15 8 10 14 12 8. You could swap just one stat pair, or you could leave it completely as you rolled it. 
 2. Max HP at Level 1 (+ or - CON mod), and Secondary Skills (Step 13 of basic character creation method).
-3. If you roll well (a 16 in a primary, a 13 in a secondary stat) you can choose a rare class (see [[Character Creation]]). All of the classes in Carcass Crawler 1 through 5 are allowed, but the classes may be broken and may require slight adjustments for fairness to all players.
+3. You can choose a rare/unusual class (see [[Character Creation]] for more information). All of the classes in Carcass Crawler 1 through 7 are allowed, but the classes may be broken and may require slight adjustments for fairness to all players.
 4. Equipment from Carcass Crawler 3 is allowed.
 5. [[Slot based encumbrance ]]rules. No need to track water consumption outside of desert areas. Rations will be tracked.
+6. The slow property is ignored. Not using a shield is already a big enough drawback!
 
 

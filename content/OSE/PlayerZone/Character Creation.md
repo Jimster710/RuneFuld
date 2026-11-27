@@ -16,7 +16,7 @@ We are mostly following the basic method outlined on Page 16 (or 18 in the PDF) 
 
 2. You can swap the placement of two of your rolled stats up to twice. For example, you could swap your CON and DEX scores and then swap your WIS and INT scores.
 
-3. Additional classes are available and listed here, but they are rarer. You must have at least a 16 in the prime requisite stat of the alternative races. If there are two prime requisite stats, you'll need a 16 in one and at least a 13 in the other. If you can roll and meet the requirements, then pick any class from the following sourcebooks (you can find them in the drive):
+3. Additional classes are available and listed here, but they are rarer. 
 
 ### **Carcass Crawler 1**
 *Acolyte, Gargantua, Goblin, Hephaestan,*
@@ -32,6 +32,9 @@ Mycelian, Tiefling*
 *Changelings and Ratlings*
 ### **Carcass Crawler 6**
 *Dwarf Brewmaster and Dwarf Runesmith*
+### **Carcass Crawler 7**
+*Dhampir*
+
 ### Necromancer
 *The Necromancer is in a separate .pdf in the drive.*
 
